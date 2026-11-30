@@ -1,0 +1,15 @@
+{
+  "name": "opencode-cost-multiplier",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that adjusts model cost display for providers priced in a non-USD currency.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": ["src"],
+  "keywords": ["opencode", "opencode-plugin", "cost", "currency"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  }
+}
